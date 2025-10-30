@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>1uplewisss — Portfolio</title>
+
+  <!-- Fuentes & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a2d04e90ce.js" crossorigin="anonymous"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon (placeholder) -->
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/6/60/Adobe_Creative_Cloud_rainbow_icon.svg">
+</head>
+<body>
+  <div class="app">
+
+    <!-- SIDEBAR (desktop) -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo">1uplewisss</div>
+        <div class="brand-sub">Graphic Designer</div>
+      </div>
+
+      <nav class="side-nav">
+        <a href="#home" class="active"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="#projects"><i class="fa-solid fa-diagram-project"></i> Proyectos</a>
+        <a href="#about"><i class="fa-solid fa-user"></i> Sobre mí</a>
+        <a href="#services"><i class="fa-solid fa-pen-to-square"></i> Servicios</a>
+        <a href="#contact"><i class="fa-solid fa-paper-plane"></i> Pedidos</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a class="whatsapp" href="https://wa.me/8292947157" target="_blank" aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i> <span>WhatsApp</span>
+        </a>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+          <a href="#" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- HEADER / TOPBAR for mobile -->
+    <header class="topbar">
+      <button id="menuToggle" class="burger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="topbar-title">1uplewisss</div>
+      <a class="whatsapp mini" href="https://wa.me/1234567890" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main" id="mainContent">
+
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <h1>Design driven by concept. Crafted with intent.</h1>
+            <p class="lead">I make branding, editorial, motion and digital experiences with a minimal & bold visual language — by <strong>1uplewisss</strong>.</p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">Ver proyectos</a>
+              <a href="#contact" class="btn btn-ghost">Solicitar diseño</a>
+            </div>
+          </div>
+
+          <div class="hero-panel">
+            <div class="panel-header">Stack — Adobe Creative Cloud</div>
+            <div class="icons-row">
+              <!-- icon placeholders -->
+              <img alt="Photoshop" title="Photoshop" src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg">
+              <img alt="Illustrator" title="Illustrator" src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg">
+              <img alt="Premiere" title="Premiere Pro" src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Adobe_Premiere_Pro_CC_icon.svg">
+              <img alt="After Effects" title="After Effects" src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg">
+              <img alt="Lightroom" title="Lightroom" src="https://upload.wikimedia.org/wikipedia/commons/3/31/Adobe_Lightroom_CC_icon.svg">
+            </div>
+            <div class="panel-footer">
+              <div class="stat">
+                <div class="num">6+</div><div class="label">Years</div>
+              </div>
+              <div class="stat">
+                <div class="num">150+</div><div class="label">Projects</div>
+              </div>
+              <div class="stat">
+                <div class="num">5</div><div class="label">Awards</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="projects section-large">
+        <div class="section-head">
+          <h2>Proyectos recientes</h2>
+          <div class="filters">
+            <button class="filter active" data-filter="*">Todos</button>
+            <button class="filter" data-filter="branding">Branding</button>
+            <button class="filter" data-filter="editorial">Editorial</button>
+            <button class="filter" data-filter="motion">Motion</button>
+            <button class="filter" data-filter="packaging">Packaging</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project cards (at least 8 for big gallery) -->
+          <article class="project-card" data-category="branding" data-title="OdysCee Identity" data-img="https://via.placeholder.com/1200x800" data-desc="Full brand identity and packaging for OdysCee Studios.">
+            <div class="thumb"><img src="img/ARTE1.png" alt=""></div>
+            <div class="meta">
+              <h3>Arte para equipo de podcast</h3>
+              <p>Branding · Social Media</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="editorial" data-title="Minimal Magazine" data-img="https://via.placeholder.com/1200x800" data-desc="Editorial layout & art direction.">
+            <div class="thumb"><img src="https://via.placeholder.com/800x800?text=Editorial+1" alt=""></div>
+            <div class="meta">
+              <h3>Minimal Magazine</h3>
+              <p>Editorial · Layout</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="motion" data-title="Motion Promo" data-img="https://via.placeholder.com/1200x800" data-desc="Promo animation for a product launch.">
+            <div class="thumb"><img src="https://via.placeholder.com/800x800?text=Motion+1" alt=""></div>
+            <div class="meta">
+              <h3>Motion Promo</h3>
+              <p>Motion · Video</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="branding" data-title="Y2K Capsule" data-img="https://via.placeholder.com/1200x800" data-desc="Capsule collection visuals & lookbook.">
+            <div class="thumb"><img src="https://via.placeholder.com/800x800?text=Fashion+1" alt=""></div>
+            <div class="meta">
+              <h3>Y2K Capsule</h3>
+              <p>Branding · Lookbook</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="packaging" data-title="Soda Can Design" data-img="https://via.placeholder.com/1200x800" data-desc="Packaging design and dielines.">
+            <div class="thumb"><img src="https://via.placeholder.com/800x800?text=Packaging+1" alt=""></div>
+            <div class="meta">
+              <h3>Soda Can Design</h3>
+              <p>Packaging</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="editorial" data-title="Poetry Zine" data-img="https://via.placeholder.com/1200x800" data-desc="Small-run zine design.">
+            <div class="thumb"><img src="https://via.placeholder.com/800x800?text=Zine+1" alt=""></div>
+            <div class="meta">
+              <h3>Poetry Zine</h3>
+              <p>Editorial · Print</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="motion" data-title="UI Microanimation" data-img="https://via.placeholder.com/1200x800" data-desc="Micro interactions for a product UI.">
+            <div class="thumb"><img src="https://via.placeholder.com/800x800?text=UI+Motion+1" alt=""></div>
+            <div class="meta">
+              <h3>UI Microanimation</h3>
+              <p>Motion · UI</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="branding" data-title="Logo Suite" data-img="https://via.placeholder.com/1200x800" data-desc="Flexible logo system and variants.">
+            <div class="thumb"><img src="https://via.placeholder.com/800x800?text=Logo+1" alt=""></div>
+            <div class="meta">
+              <h3>Logo Suite</h3>
+              <p>Branding · System</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-actions">
+          <button id="loadMore" class="btn btn-outline">Cargar más</button>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="about section-large">
+        <div class="about-grid">
+          <div class="bio">
+            <h2>Sobre mí</h2>
+            <p>Soy <strong>1uplewisss</strong>, diseñador gráfico y narrador visual. Trabajo con identidad de marca, dirección de arte, editorial y motion graphics. Mi aproximación mezcla minimalismo, detalle tipográfico y paletas contrastantes.</p>
+
+            <ul class="skills">
+              <li><strong>Branding</strong> — identidad, sistemas de marca</li>
+              <li><strong>Editorial</strong> — layout, tipografía</li>
+              <li><strong>Motion</strong> — promos, microinteractions</li>
+              <li><strong>Packaging</strong> — mockups y dielines</li>
+            </ul>
+
+            <a href="#contact" class="btn">Trabaja conmigo</a>
+          </div>
+
+          <div class="bio-art">
+            <div class="portrait">
+              <img src="https://via.placeholder.com/600x800?text=Portrait" alt="1uplewisss portrait">
+            </div>
+
+            <div class="credentials">
+              <div><strong>Disponible para:</strong> Freelance & colaboraciones</div>
+              <div><strong>Localización:</strong> República Dominicana</div>
+              <div><strong>Contacto:</strong> <a href="luisjimenezx01@gmail.com">luisjimenezx01@gmail.com</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES / ORDER FORM -->
+      <section id="services" class="services section-medium">
+        <div class="section-head">
+          <h2>Servicios & Pedido Personalizado</h2>
+          <p class="muted">Rellena el formulario con la mayor cantidad de detalles; te responderé por WhatsApp.</p>
+        </div>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h3>Branding Completo</h3>
+            <p>Logo, sistema de marca, aplicaciones y guidelines.</p>
+          </div>
+          <div class="service-card">
+            <h3>Editorial</h3>
+            <p>Diseño de revistas, zines y catálogos.</p>
+          </div>
+          <div class="service-card">
+            <h3>Motion & Video</h3>
+            <p>Promos, intros y microanimaciones.</p>
+          </div>
+
+          <form id="orderForm" class="order-form" action="https://formspree.io/f/xaylbzyo" method="POST">
+            <label>
+              Tu nombre
+              <input name="name" required placeholder="Nombre completo">
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" required placeholder="tu@correo.com">
+            </label>
+            <label>
+              Tipo de servicio
+              <select name="service" required>
+                <option value="brand">Branding</option>
+                <option value="editorial">Editorial</option>
+                <option value="motion">Motion</option>
+                <option value="packaging">Packaging</option>
+                <option value="otro">Otro</option>
+              </select>
+            </label>
+            <label>
+              Describe tu proyecto (breve)
+              <textarea name="message" rows="4" required placeholder="Qué necesitas, plazos, presupuesto (si tienes)"></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Enviar solicitud</button>
+              <a class="btn btn-ghost" id="sendWhatsapp" href="#">Enviar por WhatsApp</a>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- CONTACT / FOOTER -->
+      <section id="contact" class="contact section-small">
+        <h2>Contacto</h2>
+        <p class="muted">¿Listo para comenzar? Manda un mensaje directo por WhatsApp o usa el formulario.</p>
+
+        <div class="contact-cards">
+          <div class="card">
+            <h4>Email</h4>
+            <p><a href="mailto:you@example.com">luisjimenezx01@gmail.com</a></p>
+          </div>
+          <div class="card">
+            <h4>WhatsApp</h4>
+            <p><a href="https://wa.me/1234567890" target="_blank">+1 829 294 7157</a></p>
+          </div>
+          <div class="card">
+            <h4>Location</h4>
+            <p>República Dominicana</p>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div>© 2025 1uplewisss — Graphic Design</div>
+          <div class="footer-links">
+            <a href="#">Privacy</a> · <a href="#">Credits</a>
+          </div>
+        </footer>
+      </section>
+
+    </main>
+
+    <!-- PROJECT MODAL (lightbox) -->
+    <div id="projectModal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose" aria-label="Cerrar">&times;</button>
+        <div class="modal-left">
+          <img id="modalImage" src="" alt="project large">
+        </div>
+        <div class="modal-right">
+          <h3 id="modalTitle">Título</h3>
+          <p id="modalDesc">Descripción breve del proyecto</p>
+          <div class="modal-meta">
+            <div><strong>Cliente:</strong> Example</div>
+            <div><strong>Año:</strong> 2025</div>
+            <div><strong>Servicios:</strong> Branding / Packaging</div>
+          </div>
+
+          <div class="modal-actions">
+            <a id="modalOpen" class="btn btn-outline" href="#" target="_blank">Ver case</a>
+            <a id="modalContact" class="btn btn-primary" href="#">Contactar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/program.js" defer></script>
+</body>
+</html>
